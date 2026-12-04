@@ -9,7 +9,7 @@ const ACTIVITEITEN_DATA = [
     "type": "bijeenkomst",
     "beschrijving": "Publiekswebinar over de belangrijkste veranderingen en inzichten uit het vernieuwde Kwaliteitskader Palliatieve Zorg: wat mag je verwachten van palliatieve zorg, welke rol spelen wensen en behoeften van patiënten en naasten, en de vier dimensies (lichamelijk, psychisch, sociaal, zingeving). Arts-onderzoeker Annelot van der Meulen (LUMC) in gesprek met Maurice van der Vorst (internist-oncoloog Rijnstate, voorzitter werkgroep actualisatie kwaliteitskader), Fulco van Hulst (geestelijk verzorger), Carel Veldhoven (kaderhuisarts palliatieve zorg) en een ervaringsdeskundige. Georganiseerd door Carend en PZNL, mogelijk gemaakt door NPPZ II. Kosten: gratis; aanmelden is verplicht.",
     "doelgroep": "Zorg- en hulpverleners, patiënten, naasten en andere geïnteresseerden",
-    "actielijn": "Maatschappelijke bewustwording" "Deskundigheidsbevordering",
+    "actielijn": "Maatschappelijke bewustwording",
     "url": "https://carend.nl/publiekswebinars/publiekswebinar-vernieuwd-kwaliteitskader-palliatieve-zorg",
     "relatie": "niet-direct"
   },
